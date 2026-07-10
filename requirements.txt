@@ -1,0 +1,4 @@
+websockets
+google-generativeai
+python-dotenv
+sqlalchemy
